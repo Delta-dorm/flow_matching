@@ -1,0 +1,3 @@
+learning_lab/** text eol=lf
+README_*.md text eol=lf
+docs/superpowers/** text eol=lf

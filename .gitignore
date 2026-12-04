@@ -71,3 +71,9 @@ output_dir/
 *mixture_uniform_step=320001/
 *.out
 *.err
+# Local learning experiment
+.tools/
+.cache/
+.venv/
+runs/
+release/

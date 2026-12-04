@@ -1,3 +1,5 @@
+> **Local learning experiment:** start with [the Chinese experiment guide](README_%E5%AE%9E%E9%AA%8C%E5%85%A5%E5%8F%A3.md). Runnable offline 2D reference, exercises, Linux launcher and source ZIP are in `learning_lab/`. Upstream code below is preserved.
+
 <div align="center">
 
 # Flow Matching

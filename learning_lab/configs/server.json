@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "steps": 5000,
+  "batch_size": 1024,
+  "hidden": 128,
+  "lr": 0.001,
+  "eval_samples": 2048,
+  "eval_nfes": [
+    10,
+    20,
+    40,
+    80
+  ],
+  "log_every": 100,
+  "device": "cuda",
+  "num_threads": 2
+}

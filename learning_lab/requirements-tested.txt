@@ -1,0 +1,5 @@
+# Direct versions actually used for local checks; not a Linux CUDA wheel lock.
+# Local Python 3.13.13, Windows; Linux binaries must be selected separately.
+torch==2.11.0
+numpy==2.4.4
+matplotlib==3.10.8
